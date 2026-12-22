@@ -55,10 +55,10 @@ permalink: /blog/:title
 collections:
   projects:
     output: true
-    permalink: /projects/:name
+    permalink: /:collection/:name/
   gallery:
     output: true
-    permalink: /gallery/:name
+    permalink: /:collection/:name/
 
 
 ### Disqus ###
