@@ -2,9 +2,9 @@
 title               : The Nerd Territory
 description         : >-
                       Republic of smart people
-baseurl             : "/fresh-homepage"                     # Leave empty for username.github.io; use "/repo-name" for a project site
+baseurl             : "/"                     # Leave empty for username.github.io; use "/repo-name" for a project site
 url                 : "https://nerdutils.github.io" # Replace with your actual GitHub Pages URL
-repository          : nerdutils/fresh-homepage  # Required for automatic GitHub project metadata
+repository          : nerdutils/nerdutils.github.io  # Required for automatic GitHub project metadata
 remote_theme        : yousinix/portfolYOU
 open_new_tab        : true                  # Set true to open external links in a new tab
 
