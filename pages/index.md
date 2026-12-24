@@ -1,6 +1,6 @@
 ---
-layout: default
+layout: page
+title: Search?
+permalink: /search/
 ---
-
-# The Nerd Republic
-## Where all your nerdy stuff comes true
+# Search it yourself. 
