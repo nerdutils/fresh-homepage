@@ -1,6 +1,7 @@
 ---
 layout: page
-title: Gallery
+title: Images
 permalink: /gallery/
 weight: 1
 ---
+

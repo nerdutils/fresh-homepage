@@ -2,7 +2,7 @@
 name: The Banana
 tools: [Photoshop, Illustrator]
 image: /assets/Bananpeel.png
-description: The Banana
+description: Bananas are cool. So is the image.
 ---
 
 # The Banana
