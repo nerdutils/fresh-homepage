@@ -25,10 +25,10 @@ nav_exclude:                                 # Pages to exclude from the top nav
 ### Author Info ###
 author:
   name              : Nerds
-  image             : /assets/Bananpeel.png # Direct image URL or local path like /assets/profile.jpg
+  image             : /assets/favicon.ico # Direct image URL or local path like /assets/profile.jpg
 # behance           : your_username
 # dribbble          : your_username
-  email             : username@domain.com
+# email             : username@domain.com
 # facebook          : your_username
   github            : d-445
 # gitlab            : your_username
