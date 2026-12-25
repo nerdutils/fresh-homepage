@@ -1,10 +1,10 @@
 ---
-layout: default
+layout: post
 title: I dunno
 description: Happy Holidays???
-tags: Fun
+tags: [Fun]
 style: fill
-color: success 
+color: success
 ---
 
 # Happy Christmas
